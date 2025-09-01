@@ -1,0 +1,15 @@
+[project]
+name = "soai-grandma-stories"
+version = "0.1.0"
+description = "A Streamlit app for generating and sharing grandma stories with AI"
+authors = [
+    { name="Saiteja", email="your-email@example.com" }
+]
+readme = "README.md"
+license = { file="LICENSE.md" }
+
+[tool.setuptools]
+packages = ["soai-grandma-stories"]
+
+[project.dependencies]
+streamlit = "*"
